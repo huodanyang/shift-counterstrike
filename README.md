@@ -40,3 +40,7 @@ Game direction, design choices, playtesting and iteration: huodanyang, with feed
 ## 中文说明
 
 《移位反击》是一款单人换位反杀游戏，主题为 SHIFT。你可以与红兽、黄色炮台、紫色无人机交换位置，让敌人承受自己的子弹或场地机关。主场景为玩具王国，包含终点闯关与无尽生存。电脑版 WASD 移动、鼠标指向目标、Shift 换位；手机横屏使用摇杆和换位按钮。排行榜仅保存在本机。源码及美术、音效实现主要由 AI 协助编写，作者负责设计决策、试玩反馈与迭代。
+
+## Development history
+
+See [DEVELOPMENT_HISTORY.md](DEVELOPMENT_HISTORY.md) for 15 major development milestones and the surviving edit/test script archive [development-history.zip](development-history.zip). This retrospective was added after submission; it does not fabricate historical commits or replace the playable build.
